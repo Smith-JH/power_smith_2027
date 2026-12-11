@@ -1,7 +1,9 @@
 # Power in Neuroscience
 
 Supplementary data & results for:
+
 **Power, bias and statistical reporting in neuroscience - challenges and solutions**
+
 Jack Smith, Rachel Brouwer, Danielle Posthuma, Matthijs Verhage, Martijn van den Heuvel, Conor Dolan, Sophie van der Sluis
 
 
