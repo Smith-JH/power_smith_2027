@@ -1,7 +1,9 @@
 # Power, bias and statistical reporting in neuroscience - challenges and solutions
-Jack Smith, Rachel Brouwer, Danielle Posthuma, Matthijs Verhage, Martijn van den Heuvel, Conor Dolan, Sophie van der Sluis
+_Jack Smith, Rachel Brouwer, Danielle Posthuma, Matthijs Verhage, Martijn van den Heuvel, Conor Dolan, Sophie van der Sluis_
+
 
 
 Supplementary data & results
+
 
 This data and figures in this supplement concern the data for 2023 and 2026 analysed separately.
