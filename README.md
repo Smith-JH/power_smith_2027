@@ -3,10 +3,10 @@ _Jack Smith, Rachel Brouwer, Danielle Posthuma, Matthijs Verhage, Martijn van de
 
 
 
-Supplementary data & results
+Supplementary results 2023, 2026
 
 
-This data and figures in this supplement concern the data for 2023 and 2026 analysed separately.
+The tables and figures in these supplements concern the data for 2023 and 2026, analysed separately.
 
 
 [Supplemental results 2023](https://github.com/Smith-JH/power_smith_2027/blob/main/2023/supplementary_results_2023.pdf)
